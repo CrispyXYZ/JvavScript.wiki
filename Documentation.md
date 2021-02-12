@@ -38,20 +38,21 @@ v0 / v1
 ## API
 
 ```python
-┣using(x)
-┣System
-┃┣exit()
-┃┗out
-┃　┗println(x)
-┗Math
-　┣PI
-　┣E
-　┣sin(x)
-　┣cos(x)
-　┣tan(x)
-　┣cot(x)
-　┣sec(x)
-　┗csc(x)
+.
+├── Math
+│    ├── E
+│    ├── PI
+│    ├── cos(x)
+│    ├── cot(x)
+│    ├── csc(x)
+│    ├── sec(x)
+│    ├── sin(x)
+│    └── tan(x)
+├── System
+│    ├── exit()
+│    └── out
+│          └── println(x)
+└── using(x)
 ```
 
 
@@ -95,18 +96,19 @@ v0 / v1
 ## API
 
 ```python
-┣using(x)
-┣System
-┃┣exit()
-┃┗out
-┃　┗println(x)
-┗Math
-　┣PI
-　┣E
-　┣sin(x)
-　┣cos(x)
-　┣tan(x)
-　┣cot(x)
-　┣sec(x)
-　┗csc(x)
+.
+├── Math
+│    ├── E
+│    ├── PI
+│    ├── cos(x)
+│    ├── cot(x)
+│    ├── csc(x)
+│    ├── sec(x)
+│    ├── sin(x)
+│    └── tan(x)
+├── System
+│    ├── exit()
+│    └── out
+│          └── println(x)
+└── using(x)
 ```
