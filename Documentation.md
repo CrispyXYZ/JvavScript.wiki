@@ -34,34 +34,26 @@ v0 - v1
 v0 * v1
 v0 / v1
 ```
+
 ## API
-using(x)
 
-System
+```python
+┣using(x)
+┣System
+┃┣exit()
+┃┗out
+┃　┗println(x)
+┗Math
+　┣PI
+　┣E
+　┣sin(x)
+　┣cos(x)
+　┣tan(x)
+　┣cot(x)
+　┣sec(x)
+　┗csc(x)
+```
 
-> exit()
-
-> out
-
-> > println(x)
-
-Math
-
-> PI
-
-> E
-
-> sin
-
-> cos
-
-> tan
-
-> cot
-
-> sec
-
-> csc
 
 # 帮助文档 （简体中文）
 
@@ -98,4 +90,23 @@ v0 + v1
 v0 - v1
 v0 * v1
 v0 / v1
+```
+
+## API
+
+```python
+┣using(x)
+┣System
+┃┣exit()
+┃┗out
+┃　┗println(x)
+┗Math
+　┣PI
+　┣E
+　┣sin(x)
+　┣cos(x)
+　┣tan(x)
+　┣cot(x)
+　┣sec(x)
+　┗csc(x)
 ```
