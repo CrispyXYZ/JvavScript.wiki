@@ -12,7 +12,7 @@
 ```
 * Set a value to a variable:
 ```python
-VariableName = value;
+VariableName = value
 VariableName: set(value)
 ```
 * Comments:
@@ -34,6 +34,12 @@ v0 - v1
 v0 * v1
 v0 / v1
 ```
+* Compare:
+```python
+v0 == v1
+v0: equals(v1)
+v0: eq(v1)
+```
 
 ## API
 
@@ -52,7 +58,8 @@ v0 / v1
 │    ├── exit()
 │    └── out
 │          └── println(x)
-└── using(x)
+├── using(x)
+└── invoke()
 ```
 
 
@@ -73,7 +80,7 @@ v0 / v1
 变量名 = 值;
 变量名: set(值)
 ```
-* 注释:
+* 注释：
 ```python
 #这是一个注释
 ```
@@ -91,6 +98,12 @@ v0 + v1
 v0 - v1
 v0 * v1
 v0 / v1
+```
+* 比较：
+```python
+v0 == v1
+v0: equals(v1)
+v0: eq(v1)
 ```
 
 ## API
@@ -110,5 +123,6 @@ v0 / v1
 │    ├── exit()
 │    └── out
 │          └── println(x)
-└── using(x)
+├── using(x)
+└── invoke()
 ```
